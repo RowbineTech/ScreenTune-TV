@@ -30,7 +30,7 @@
 - **Dolby Vision — Profile 8.1 (5 Guided Steps):** Bundled Profile 8.1 clips that trigger your TV's native **Dolby Vision** picture mode, scoped to the adjustments Dolby Vision lets you tune (Picture Mode, Black Level, Sharpness, Colour Sanity Check, and Colour Temperature).
 - **1-Button Clean View:** Press **OK** to hide the guide card completely so nothing interferes with dark patterns or your TV's picture menu. Press **▼** to move the guide card to any edge of the screen.
 - **4 Studio Themes:** *Studio Dark*, *Midnight Slate*, *Warm Cinema*, and *High Contrast* (live test patterns always remain neutral dark for accurate eye adaptation).
-- **100% Offline & Private:** Zero ads, zero tracking, zero network permissions. [Privacy Policy](https://rowbinetech.github.io/screentune-privacy/).
+- **100% Offline & Private:** Zero ads, zero tracking, zero network permissions.
 
 ---
 
@@ -79,3 +79,4 @@
 ScreenTune is free, offline, and ad-free. If it helped you dial in your TV picture, consider leaving a tip:
 
 [![Support on Ko-fi](https://img.shields.io/badge/Buy%20me%20a%20coffee%20on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/rowbine)
+
