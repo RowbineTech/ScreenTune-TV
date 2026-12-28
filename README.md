@@ -6,7 +6,7 @@
 
 **ScreenTune** is a guided, offline TV picture calibration app for **Android TV, Google TV, and Fire TV**. It replaces confusing YouTube test videos with plain-English instructions, brand-adapted TV menu names, and side-by-side **"What Good Looks Like"** visual examples on every screen.
 
-> **[Download Latest Release (v1.0.0 APK)](https://github.com/RowbineTech/ScreenTune-TV/releases/latest)**
+> **[Download Latest Release (v1.0.0 APK)](https://github.com/RowbineTech/ScreenTune-TV/releases/latest)** &nbsp;|&nbsp; [![Support on Ko-fi](https://img.shields.io/badge/Support%20on-Ko--fi-FF5E5B?style=flat&logo=ko-fi&logoColor=white)](https://ko-fi.com/rowbine)
 
 ---
 
@@ -71,3 +71,11 @@
 - **BACK** — Return to Home
 
 *Note: HDR10 and Dolby Vision modes require a TV or streaming device with hardware HDR10 / Dolby Vision decoding support.*
+
+---
+
+## Support ScreenTune
+
+ScreenTune is free, offline, and ad-free. If it helped you dial in your TV picture, consider leaving a tip:
+
+[![Support on Ko-fi](https://img.shields.io/badge/Buy%20me%20a%20coffee%20on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/rowbine)
